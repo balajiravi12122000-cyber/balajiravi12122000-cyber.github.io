@@ -142,12 +142,17 @@ footer{border-top:1px solid rgba(212,175,55,.4);background:rgba(11,7,20,.7);colo
 #chatForm button{background:linear-gradient(135deg,#b8912a,#f6e27a);font-family:Cinzel,serif}
 .quick button{color:#f1d97a;border-color:rgba(212,175,55,.6)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+html,body{overflow-x:hidden;max-width:100%}
+.logo{white-space:nowrap}
+#burger{display:none;background:none;border:1px solid rgba(212,175,55,.6);border-radius:10px;color:var(--gold2);font-size:20px;line-height:1;padding:8px 12px;cursor:pointer}
 @media(max-width:860px){
- nav{padding:13px 4vw;gap:10px}.logo{font-size:17px}
- .navlinks{display:flex;overflow-x:auto;max-width:44vw;gap:16px;scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}
- nav .btn{padding:10px 14px;font-size:11px;white-space:nowrap}
- .hero{min-height:auto;align-items:start;align-content:start;gap:30px;padding:92px 5vw 52px}.avatarWrap{margin-top:6px}
- .hero h1{font-size:clamp(42px,12.5vw,58px);margin:12px 0 14px}.eyebrow{font-size:11px;line-height:1.7}
+ nav{padding:12px 4vw;gap:8px}.logo{font-size:16px;white-space:nowrap;flex-shrink:0}
+ #burger{display:block;margin-left:auto}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(16,7,28,.97);border-bottom:1px solid rgba(212,175,55,.45);padding:8px 5vw 14px}
+ .navlinks.open{display:flex}.navlinks a{padding:12px 2px;border-bottom:1px solid rgba(212,175,55,.15);font-size:15px}
+ nav .btn{padding:9px 13px;font-size:11px;white-space:nowrap;flex-shrink:0}
+ .hero{min-height:auto;align-items:start;align-content:start;gap:26px;padding:88px 5vw 48px}.avatarWrap{margin-top:6px}
+ .hero h1{font-size:clamp(34px,10.5vw,46px);line-height:1.05;margin:10px 0 12px;overflow-wrap:break-word}.eyebrow{font-size:10px;line-height:1.6;letter-spacing:.18em}
  .cta{margin-top:24px}.stats{margin-top:28px}
  section{padding:72px 5vw}.contact{padding:40px 20px}
  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:13px}.stat b{font-size:24px}
@@ -165,7 +170,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @media(prefers-reduced-motion:reduce){.robotBob,.robotEyes,.robotAntenna,.robotArm,.robotHand{animation:none}}
 </style></head><body><div id="progress"></div>
 <nav><a class="logo" href="#top">Balaji<span>.</span>Ravi</a>
-<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+<button id="burger" aria-label="Menu" aria-expanded="false">☰</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
 <button class="btn" onclick="downloadResume()">Resume ↓</button></nav>
 
 <header class="hero" id="top"><div>
@@ -262,4 +267,4 @@ if(q.includes('hello')||q.includes('hi'))return "Hello! Ask me about Balaji's sk
 return "I can help with skills, experience, projects, education, contact or the resume. Try one of those!"}
 function ask(q){if(!document.getElementById('chat').classList.contains('open'))toggleChat();addMsg(q,'me');setTimeout(()=>addMsg(answer(q),'bot'),350)}
 function sendChat(e){e.preventDefault();const i=document.getElementById('chatIn');if(!i.value.trim())return false;ask(i.value.trim());i.value='';return false}
-</script></body></html>
+</script><script>var b=document.getElementById('burger'),n=document.getElementById('navlinks');b.onclick=function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'};n.querySelectorAll('a').forEach(function(a){a.onclick=function(){n.classList.remove('open');b.textContent='☰'}})</script></body></html>
