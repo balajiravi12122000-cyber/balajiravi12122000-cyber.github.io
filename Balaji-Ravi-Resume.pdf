@@ -1,0 +1,167 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 11 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
+endobj
+6 0 obj
+<< /Length 4402 >>
+stream
+BT /F2 24 Tf 0.024 0.275 0.235 rg 48 765.2 Td (Balaji Ravi) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.000 rg 48 745.2 Td (Real World Evidence Analyst | Statistical Programming | Data Science) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 724.8 Td (Bengaluru, Karnataka | +91 7010792181 | balajiravi12122000@gmail.com) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.706 rg 48 708.2 Td (LinkedIn: linkedin.com/in/balaji-ravi-b4668b95) Tj ET
+BT /F2 10 Tf 0.000 0.000 0.706 rg 48 691.8 Td (Portfolio: https://balaji1212.github.io/) Tj ET
+BT /F2 10 Tf 0.000 0.000 0.706 rg 48 675.2 Td (GitHub: https://github.com/balaji1212) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 642.4 Td (Professional Summary) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 623.9 Td (Real World Evidence Analyst with experience supporting observational and post-market research) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 609.4 Td (through SAS programming, SQL, Snowflake and healthcare data analysis. Familiar with RWE/RWD,) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 594.9 Td (HEOR concepts, epidemiological measures, treatment-pattern analysis and clinical evidence) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 580.4 Td (generation. Also experienced in building academic machine-learning projects involving) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 565.9 Td (regression, convolutional neural networks and recurrent neural networks. Currently pursuing an) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 551.4 Td (MSc in Data Science \(AI & ML\).) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 518.5 Td (Core Skills) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 500.0 Td (Clinical/RWE: Real-World Evidence \(RWE\), Real-World Data \(RWD\), HEOR concepts, observational) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 485.5 Td (studies, protocol-aligned analysis, drug utilization, treatment patterns, HCRU, epidemiological) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 471.0 Td (measures) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 452.5 Td (Programming/Data: SAS, SAS Macros, SQL, Python, R \(beginner\), Snowflake) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 434.0 Td (Clinical Standards/Outputs: SDTM, ADaM, TLFs, reproducible statistical outputs) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 415.5 Td (Machine Learning: Linear Regression, RFE, CNN, RNN, LSTM, GRU, feature engineering, model) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 401.0 Td (evaluation) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 382.5 Td (Visualization/Databases: Tableau, Power BI, Optum, Flatiron, MarketScan, Market Clarity, JMDC,) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 368.0 Td (MDV) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 335.2 Td (Professional Experience) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.000 rg 48 313.2 Td (Real World Evidence Analyst ? Apr 2023 - Present) Tj ET
+BT /F2 10 Tf 0.000 0.000 0.000 rg 48 296.7 Td (Fortrea Drug Development, Bengaluru) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 280.2 Td (-  Develop SAS programs for real-world evidence analysis in alignment with study protocols and) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 265.7 Td (    client-defined standards.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 249.2 Td (-  Execute post-market RWE analyses using Snowflake and support evidence generation for drug) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 234.7 Td (    utilization research.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 218.2 Td (-  Collaborate with RWE scientists, epidemiologists, data scientists and global evidence teams) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 203.7 Td (    on real-world data analysis.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 187.2 Td (-  Support protocol development and targeted literature reviews that inform evidence-generation) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 172.7 Td (    strategies.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 156.2 Td (-  Maintain adherence to SOPs and contribute to accurate, reproducible statistical outputs.) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 123.4 Td (Selected Projects) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 97.4 Td (1. Pfizer Real-World Evidence Analysis | SAS Studio and Snowflake) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 80.9 Td (-  Generated statistical tables and figures using SAS macros for a post-market study context.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 64.4 Td (-  Analysed drug-utilization patterns and fill-rate metrics using Snowflake data.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 706.2 287.2 720.2] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/balaji-ravi-b4668b95) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 689.8 256.0 703.8] /Border [0 0 0] /A << /S /URI /URI (https://balaji1212.github.io/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 673.2 240.4 687.2] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 95.4 419.8 110.4] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/01-pfizer-rwe-analysis) >> >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 12 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Annots [13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R] >>
+endobj
+12 0 obj
+<< /Length 4432 >>
+stream
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 783.5 Td (-  Applied RWE/RWD and HEOR concepts including prevalence, incidence, treatment patterns,) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 769.0 Td (    burden of illness and HCRU/cost analysis.) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 743.0 Td (2. Order Delivery Time Prediction | Python, Pandas, Scikit-learn) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 726.5 Td (-  Built a regression workflow with datetime feature engineering for delivery duration, order) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 712.0 Td (    hour and day of week.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 695.5 Td (-  Performed exploratory analysis, correlation checks and outlier handling; trained and) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 681.0 Td (    evaluated Linear Regression.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 664.5 Td (-  Conducted residual and coefficient analysis to interpret model behaviour.) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 638.6 Td (3. Delivery-Time Feature Selection and Model Interpretation | RFE, Linear Regression) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 622.1 Td (-  Applied Recursive Feature Elimination \(RFE\) to compare feature counts and identify an eight-) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 607.6 Td (    feature model.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 591.1 Td (-  Compared scaled and unscaled coefficients; evaluated with regression metrics and residual) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 576.6 Td (    diagnostics.) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 550.6 Td (4. Waste Material Image Classification | CNN, TensorFlow/Keras) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 534.1 Td (-  Developed a three-convolutional-layer CNN for seven waste categories: food waste, metal,) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 519.6 Td (    paper, plastic, other, cardboard and glass.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 503.1 Td (-  Implemented resizing, label encoding, train/validation splitting, batch normalization and) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 488.6 Td (    dropout.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 472.1 Td (-  Trained with validation monitoring, learning-rate reduction and model checkpointing.) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 446.2 Td (5. Waste Classification with Data Augmentation | CNN, TensorFlow/Keras) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 429.7 Td (-  Built augmentation pipeline: random flips, rotation, zoom, translation and contrast.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 413.2 Td (-  Balanced/augmented training images and trained a second CNN for comparison with the) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 398.7 Td (    baseline.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 382.2 Td (-  Evaluated using accuracy and weighted precision, recall and F1-score.) Tj ET
+BT /F2 11 Tf 0.000 0.000 0.471 rg 48 356.2 Td (6. Stock Price Forecasting | Simple RNN, LSTM and GRU) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 339.7 Td (-  Prepared historical data for AMZN, GOOGL, IBM and MSFT; explored correlations, volume and) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 325.2 Td (    rolling trends.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 308.7 Td (-  Built 65-trading-day window datasets with leakage-conscious scaling.) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 292.2 Td (-  Compared Simple RNN, LSTM and GRU using RMSE, MAE and MAPE; extended to multi-target) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 277.7 Td (    forecasting.) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 244.9 Td (Education) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 226.4 Td (MSc Data Science \(AI & ML\), Liverpool John Moores University, UK \(via upGrad\) ? 2025 - Present) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 207.9 Td (Operations Management and Analytics, IIT Delhi ? 2023 - 2024) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 189.4 Td (B.Tech, Electrical and Electronics Engineering, Sri Manakula Vinayagar Engineering College,) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 174.9 Td (Puducherry ? 2018 - 2022) Tj ET
+BT /F2 13 Tf 0.024 0.275 0.235 rg 48 142.0 Td (Certification) Tj ET
+BT /F1 10 Tf 0.000 0.000 0.000 rg 48 123.5 Td (Data Analytics Certification - Great Learning) Tj ET
+BT /F2 9 Tf 0.000 0.000 0.706 rg 48 94.5 Td (Portfolio: https://balaji1212.github.io/) Tj ET
+BT /F2 9 Tf 0.000 0.000 0.706 rg 48 79.4 Td (GitHub: https://github.com/balaji1212) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 741.0 414.1 756.0] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/02-order-delivery-time-prediction) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 636.6 528.5 651.6] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/03-delivery-feature-selection-rfe) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 548.6 402.6 563.6] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/04-waste-material-cnn-classification) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 444.2 448.4 459.2] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/05-waste-classification-augmentation) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 354.2 351.2 369.2] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212/balaji1212.github.io/tree/main/projects/06-stock-price-forecasting-rnn-lstm-gru) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 92.5 235.2 105.5] /Border [0 0 0] /A << /S /URI /URI (https://balaji1212.github.io/) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 77.4 221.2 90.4] /Border [0 0 0] /A << /S /URI /URI (https://github.com/balaji1212) >> >>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000122 00000 n 
+0000000192 00000 n 
+0000000267 00000 n 
+0000000438 00000 n 
+0000004892 00000 n 
+0000005059 00000 n 
+0000005207 00000 n 
+0000005355 00000 n 
+0000005566 00000 n 
+0000005763 00000 n 
+0000010248 00000 n 
+0000010471 00000 n 
+0000010694 00000 n 
+0000010920 00000 n 
+0000011146 00000 n 
+0000011375 00000 n 
+0000011523 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+11670
+%%EOF
